@@ -38,5 +38,4 @@
 ## 联系与合作 · Contact
 
 - **官网联系与预约演示**：[https://z1x-ai.com/#contact](https://z1x-ai.com/#contact)（免费试用，博士团队免费评估需求）
-- **邮箱**：`yhzhu99@gmail.com`
 - **公司主体**：北京秩一科技有限公司（Beijing Zhiyi Technology Co., Ltd.）
